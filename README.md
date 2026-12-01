@@ -12,7 +12,7 @@ camera. I built it expecting the usual botnets.
 
 Over about five weeks (late October to 1 December 2026), **279 distinct sources** reached that panel. Almost
 all of it was automated internet background noise. But a small number — **six** — were actual people, in real
-browsers on home internet connections, and every one of them did the same thing: they clicked the links to
+browsers on home internet connections (one through a VPN), and every one of them did the same thing: they clicked the links to
 **watch the camera's footage**. The bait meant for *attacking* the device — the same unauthenticated admin/
 debug path as a real, published Flock vulnerability — got **zero** takers the entire time.
 
@@ -63,7 +63,8 @@ counted that one as automated, not as a person.)
 
 This is the whole story in one picture (above): of everything that wandered onto the fake panel, the
 overwhelming majority was **automated noise** — generic web crawlers and, increasingly, scanners hunting for
-exposed AI/LLM endpoints — that sprays every address and every port on the internet indiscriminately. Buried in
+exposed AI/LLM endpoints (the single biggest category my own sensor sees) — spraying every address and every
+port on the internet indiscriminately. Buried in
 that noise were **six actual humans who came specifically to look at the camera**, and **zero** who tried to
 break it.
 
@@ -71,7 +72,7 @@ That inversion is the interesting part. On almost every other decoy I run, the r
 are rare and the attack bait is what lights up. On the Flock camera, the *attack* surface was dead and the
 *watch-the-footage* surface was the only thing that drew real people.
 
-## Update — a second wave (December 1)
+## The second wave (1 December)
 
 The first visitors trickled in one at a time. The second batch didn't: four more sources reached the camera in
 a single morning — three of them within a few **seconds** of each other. That's not people independently
@@ -104,8 +105,8 @@ alone over days, others arriving together the moment a link made the rounds. Tha
 actually watches — consistent with the surveillance-accountability / anti-ALPR interest that's grown up around
 Flock, plus plain curiosity.
 
-In other words: the audience for a Flock camera, at least on the open internet, isn't attackers. It's **people
-who are uneasy about being watched, turning the lens back around.**
+In other words: the audience for a Flock camera, at least on the open internet, isn't attackers. It's
+**probably people who are uneasy about being watched, turning the lens back around.**
 
 ---
 
@@ -126,7 +127,7 @@ who are uneasy about being watched, turning the lens back around.**
   [Flock admin/debug interfaces exposed to the internet without authentication](https://gainsec.com/2026/01/09/bird-hunting-season-finding-67-live-camera-feeds-and-debug-web-interfaces-accidentally-exposed-by-flock-safety/),
   and the device-takeover bait mirrors [CVE-2025-59403](https://nvd.nist.gov/vuln/detail/CVE-2025-59403)
   (unauthenticated admin API + `/adb/enable`, CVSS 9.8). The movement that maps these cameras is
-  [DeFlock](https://deflock.app/). Real Flock cameras reach the internet over cellular LTE (confirmed by
-  teardown), which is part of why an internet-exposed one is unusual to begin with.
+  [DeFlock](https://deflock.app/). Real Flock cameras reach the internet over cellular LTE, which is part of
+  why an internet-exposed one is unusual to begin with.
 - **Vantage.** Numbers are from one sensor over about five weeks (late October – 1 December 2026): 279 sources,
   six of them people, zero device-compromise attempts. One vantage point — a snapshot, not a census.

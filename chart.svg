@@ -18,7 +18,7 @@
   </g>
 
   <!-- segmented bar: all 253 -->
-  <text x="48" y="286" fill="#9c9c9c" font-size="12.5" letter-spacing="0.5">ALL 279 VISITORS</text>
+  <text x="48" y="286" fill="#9c9c9c" font-size="12.5" letter-spacing="0.5">ALL 279 SOURCES</text>
   <!-- gray = automated (247/253 of 804px = 784, minus 2px gap) -->
   <path d="M48,300 h780 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-780 a4,4 0 0 1 -4,-4 v-18 a4,4 0 0 1 4,-4 z" fill="#4a4f57"/>
   <!-- orange = the 6 people (far right sliver) -->
