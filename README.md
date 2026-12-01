@@ -2,7 +2,7 @@
 
 *A honeypot note. I expected hackers. I got the public.*
 
-![Breakdown of who reached a fake Flock camera admin panel: 247 automated scanners and bots, 6 people who came to watch the camera, 0 who tried to compromise the device.](chart.svg)
+![Breakdown of who reached a fake Flock camera admin panel: 274 automated scanners and bots, 6 people who came to watch the camera, 0 who tried to compromise the device.](chart.svg)
 
 ## TL;DR
 
@@ -39,8 +39,7 @@ dangles two very different kinds of bait:
 - **Device-takeover paths** — the endpoints you'd hit to actually compromise the hardware (enable ADB/debug
   access, grab the crash log, reboot or wipe it).
 
-Everything returns a dead end. No real footage exists, nothing is actually controllable; the panel only logs
-who reaches for what.
+Everything returns a dead end — the panel only logs who reaches for what.
 
 Through late November, a handful of visitors engaged with it as a camera, over a span of days — **one at a
 time, arriving on their own.** And they did not look like the rest of the internet:
@@ -89,13 +88,12 @@ And the batch was revealing about *what* clicks a shared link:
 
 So I've now instrumented the decoy to record, on the next wave, two things it wasn't keeping before: the
 **referrer** (which would tell me *where* the link was shared) and the visitor's **language preference** (a
-hint at *who*). Capture-only, as always — the page still does nothing but log. Next time a link makes the
-rounds, I should be able to say where it came from.
+hint at *who*). Next time a link makes the rounds, I should be able to say where it came from.
 
 ## Who they probably are
 
-I can't and won't put names to anyone. But the shape is clear enough to describe: scattered individuals on home
-connections in different countries, in normal browsers, going straight for the footage — some trickling in
+The shape is clear enough to describe: scattered individuals on home connections in different countries, in
+normal browsers, going straight for the footage — some trickling in
 alone over days, others arriving together the moment a link made the rounds. That's the fingerprint of a
 **link that got shared or surfaced in a search**, found by people who wanted to see what one of these cameras
 actually watches — consistent with the surveillance-accountability / anti-ALPR interest that's grown up around
@@ -104,25 +102,20 @@ Flock, plus plain curiosity.
 In other words: the audience for a Flock camera, at least on the open internet, isn't attackers. It's **people
 who are uneasy about being watched, turning the lens back around.**
 
-## A note on the people
-
-I'm deliberately publishing **none of their addresses**, and no city tied to anyone. Loading a public-facing
-web page is not an attack; these are curious members of the public, not adversaries, and I'm not going to burn
-someone for being nosy about surveillance gear pointed at their street. The honeypot's job here isn't to catch
-*them* — it's to show the **pattern**. The pattern is the finding; the individuals aren't.
-
-## Method, briefly
-
-- The decoy is capture-only: it serves a convincing page and logs requests. No real video, no real device
-  control, nothing is ever executed.
-- "Footage-viewing" vs "device-compromise" is separated by **what endpoint the visitor reaches for** — watching
-  or listing recordings on one side, enabling debug access / pulling crash logs / wiping footage on the other —
-  so the civilian footage-seekers are counted apart from any genuine device-hunter.
-- "Automated" vs "human" is the ordinary honeypot read: scanners spray many ports with tool fingerprints and no
-  browser behavior, and automated link-preview bots grab a single link and leave; the people show real-browser
-  behavior — loading the admin page, clicking through the footage, favicon and speed-test fetches.
-
 ---
 
-*Part of an ongoing small honeypot project. Numbers are from my own sensor and reflect one vantage point on the
-internet; they're a snapshot, not a census.*
+## Notes
+
+- **Method.** The decoy is capture-only — a convincing "Flock Admin" page that serves no real video and
+  controls nothing; it only logs who reaches for what. Footage-viewing and device-compromise are told apart by
+  which endpoint a visitor reaches for (watching or listing recordings vs. enabling debug access, pulling crash
+  logs, wiping footage). Automated vs. human is the ordinary honeypot read: scanners and link-preview bots spray
+  ports or grab a single link and leave; people load the page and click through the footage in a real browser.
+- **On intent.** A honeypot can't read intent — the same clicks could be a privacy researcher, a curious
+  neighbor, or someone with worse reasons to want eyes on a camera. This doesn't have the shape of targeted
+  misuse (scattered sources, no real feed or location behind the decoy, a single look each and gone), so
+  "curious public" is the likeliest read, not a proven one.
+- **On the people.** I'm publishing no addresses and no city tied to anyone. Loading a public web page isn't an
+  attack; these are curious members of the public, not adversaries. The pattern is the finding, not the people.
+- **Vantage.** Numbers are from one sensor and reflect a single vantage point on the internet — a snapshot, not
+  a census.
