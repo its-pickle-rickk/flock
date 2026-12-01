@@ -1,20 +1,17 @@
-# GitHub Pages metadata for jekyll-seo-tag.
-# Supplies share-preview metadata only (og:description + og:image / large card).
-# No theme or layout is set, so the default GitHub Pages rendering is unchanged.
+# GitHub Pages share-preview metadata (jekyll-seo-tag).
+# `title` is the page <title>. `description` + `image` are set as PAGE-level defaults, not
+# site-level, so the long description never leaks into the <title> tag. No `twitter:` block:
+# a card type with no username emits a bare `twitter:site = @`, and the large image card is
+# produced automatically from og:image anyway.
 
-title: "Who knocked on a fake Flock camera"
+title: Who knocked on a fake Flock camera
 
-description: >-
-  I added a fake Flock Safety ALPR camera to my honeypot expecting botnets. What showed up instead:
-  a handful of real people, in browsers, who came to watch the footage — and zero who tried to
-  compromise the device. A honeypot field note.
-
-twitter:
-  card: summary_large_image
-
-# Default social-preview image for every page (the generated card at the repo root).
 defaults:
   - scope:
       path: ""
     values:
+      description: >-
+        I added a fake Flock Safety ALPR camera to my honeypot expecting botnets. What showed up
+        instead: a handful of real people, in browsers, who came to watch the footage — and zero who
+        tried to compromise the device. A honeypot field note.
       image: https://its-pickle-rickk.github.io/flock/card.png
