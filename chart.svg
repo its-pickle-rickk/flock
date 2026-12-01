@@ -3,11 +3,11 @@
 
   <!-- title -->
   <text x="48" y="58" fill="#efefef" font-size="27" font-weight="600">Who knocked on a fake Flock camera</text>
-  <text x="48" y="88" fill="#9c9c9c" font-size="14.5">253 distinct sources reached the decoy’s admin panel. Here’s who engaged with it as a camera.</text>
+  <text x="48" y="88" fill="#9c9c9c" font-size="14.5">280 distinct sources reached the decoy’s admin panel. Here’s who engaged with it as a camera.</text>
 
   <!-- hero stats -->
   <g>
-    <text x="48"  y="192" fill="#9c9c9c" font-size="58" font-weight="700">247</text>
+    <text x="48"  y="192" fill="#9c9c9c" font-size="58" font-weight="700">274</text>
     <text x="49"  y="218" fill="#9c9c9c" font-size="14">automated scanners &amp; bots</text>
 
     <text x="372" y="192" fill="#e76624" font-size="58" font-weight="700">6</text>
@@ -18,7 +18,7 @@
   </g>
 
   <!-- segmented bar: all 253 -->
-  <text x="48" y="286" fill="#9c9c9c" font-size="12.5" letter-spacing="0.5">ALL 253 VISITORS</text>
+  <text x="48" y="286" fill="#9c9c9c" font-size="12.5" letter-spacing="0.5">ALL 280 VISITORS</text>
   <!-- gray = automated (247/253 of 804px = 784, minus 2px gap) -->
   <path d="M48,300 h780 a4,4 0 0 1 4,4 v18 a4,4 0 0 1 -4,4 h-780 a4,4 0 0 1 -4,-4 v-18 a4,4 0 0 1 4,-4 z" fill="#4a4f57"/>
   <!-- orange = the 6 people (far right sliver) -->
@@ -26,10 +26,10 @@
 
   <!-- callout to the orange sliver -->
   <line x1="843" y1="330" x2="843" y2="352" stroke="#e76624" stroke-width="1.5"/>
-  <text x="852" y="372" fill="#efefef" font-size="13" text-anchor="end">6 people — real browsers, home ISPs across the US, UK &amp; Switzerland</text>
+  <text x="852" y="372" fill="#efefef" font-size="13" text-anchor="end">6 people — real browsers, mostly home ISPs (US, UK &amp; Switzerland)</text>
 
   <!-- footnote -->
   <line x1="48" y1="398" x2="852" y2="398" stroke="#2c2c2c" stroke-width="1"/>
-  <text x="48" y="424" fill="#9c9c9c" font-size="12.5">The 247 automated = 137 web crawlers · 109 AI-endpoint (MCP/LLM) scanners · 1 default-credential grab.</text>
+  <text x="48" y="424" fill="#9c9c9c" font-size="12.5">The 274 automated are web crawlers, AI-endpoint (MCP/LLM) scanners, a credential grab, a port-scanner, and link-preview bots.</text>
   <text x="48" y="446" fill="#9c9c9c" font-size="12.5">Addresses withheld — they’re curious members of the public, not attackers. The pattern is the finding, not the people.</text>
 </svg>
