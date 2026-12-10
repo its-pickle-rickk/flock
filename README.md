@@ -63,7 +63,7 @@ counted that one as automated, not as a person.)
 
 This is the whole story in one picture (above): of everything that wandered onto the fake panel, the
 overwhelming majority was **automated noise** — generic web crawlers and, increasingly, scanners hunting for
-exposed AI/LLM endpoints (the single biggest category my own sensor sees) — spraying every address and every
+exposed AI/LLM endpoints (a growing category on my own sensor) — spraying every address and every
 port on the internet indiscriminately. Buried in
 that noise were **six actual humans who came specifically to look at the camera**, and **zero** who tried to
 break it.
@@ -131,3 +131,6 @@ In other words: the audience for a Flock camera, at least on the open internet, 
   why an internet-exposed one is unusual to begin with.
 - **Vantage.** Numbers are from one sensor over about five weeks (late October – 1 December 2026): 279 sources,
   six of them people, zero device-compromise attempts. One vantage point — a snapshot, not a census.
+- **Revision, 10 December 2026.** An earlier version called AI/LLM-endpoint scanners "the single biggest
+  category my own sensor sees". I have not measured that ranking and have withdrawn it; the text now says
+  only that the category is growing.
